@@ -2,6 +2,11 @@
 
 A macOS menu bar app that shows the frontmost window's title and lists all open windows across all desktops. Built with SwiftUI MenuBarExtra.
 
+<p align="center">
+  <img src="docs/menu-bar.png" alt="TitleBar in the macOS menu bar showing the frontmost window's title" width="200"><br><br>
+  <img src="docs/window-list.png" alt="TitleBar's window list, grouped by desktop and app" width="290">
+</p>
+
 ## Features
 - Displays the current window title in the menu bar
 - Lists all open windows grouped by desktop (macOS Spaces)
