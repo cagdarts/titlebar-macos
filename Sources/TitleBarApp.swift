@@ -343,8 +343,7 @@ final class TitleManager: ObservableObject {
             )
 
             if titleError == .success, let title = titleValue as? String, !title.isEmpty {
-                let capitalized = capitalizeWords(title)
-                setTitle(capitalized, display: truncate(capitalized))
+                setTitle(title, display: truncate(title))
                 return
             }
         }
@@ -500,15 +499,6 @@ final class TitleManager: ObservableObject {
 
         let name = app.localizedName?.lowercased() ?? ""
         return name == "brave browser" || name == "brave" || name == "google chrome"
-    }
-
-    private func capitalizeWords(_ text: String) -> String {
-        text.split(separator: " ")
-            .map { word in
-                guard let first = word.first else { return "" }
-                return String(first).uppercased() + word.dropFirst()
-            }
-            .joined(separator: " ")
     }
 
     private func truncate(_ text: String) -> String {
