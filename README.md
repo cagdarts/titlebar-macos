@@ -5,8 +5,8 @@
 macOS hides window titles behind app names, and windows on other desktops are out of sight. TitleBar puts the title of the window you're in right in the menu bar, and one click shows every open window on every desktop, so you can get back to the right one without hunting through Mission Control.
 
 <p align="center">
-  <img src="docs/menu-bar.png" alt="TitleBar in the macOS menu bar showing the frontmost window's title" width="200"><br><br>
-  <img src="docs/window-list.png" alt="TitleBar's window list, grouped by desktop and app" width="290">
+  <img src="docs/menu-bar.png" alt="TitleBar in the macOS menu bar showing the frontmost window's title" width="220"><br><br>
+  <img src="docs/window-list.png" alt="TitleBar's window list, grouped by desktop and app" width="229">
 </p>
 
 <p align="center">
