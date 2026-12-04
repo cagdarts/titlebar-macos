@@ -36,3 +36,12 @@ fastlane mac direct
 - `Info.plist`, `TitleBar.entitlements` — App metadata and entitlements
 - `install.sh` — Build and install to /Applications
 - `fastlane/` — Release automation
+
+## Privacy
+TitleBar collects no data and makes no network connections. Window titles are read locally and never leave your Mac. See [PRIVACY.md](PRIVACY.md).
+
+## Contributing
+Issues and pull requests are welcome.
+
+## License
+[MIT](LICENSE) © 2026 Çağdaş Ağırtaş
